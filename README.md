@@ -1,5 +1,9 @@
 # Number Theory & Cryptanalysis in Maxima
 
+Course: Number Theory
+Instructor: Dr. Gholamzadeh Mahmoudi
+University: Sharif University of Technology
+
 A Maxima implementation of classical number theory algorithms with **direct applications in cryptanalysis and modern cryptography**. Covers Gaussian integer arithmetic, factoring algorithms (Pollard's ρ and p−1), binary quadratic forms, continued fractions, the Pell equation, and Hensel lifting.
 
 ##  Overview
